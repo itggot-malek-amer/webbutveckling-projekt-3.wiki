@@ -8,3 +8,15 @@ Jag känner att jag skrivit för mycket i skissen så kanske kommer behöva ta b
 
 Nästa gång:
 Nästa gång ska jag fortsätta koda mina start sida och jag hoppas jag hinner klart med den till då så jag kan börja med mina andra delsidor
+
+
+
+
+
+slut:
+
+vad blev jag stoltast över?
+
+vad var svårast?
+
+vilka förbättringar kan jag göra?
